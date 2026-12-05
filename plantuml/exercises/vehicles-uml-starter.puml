@@ -40,10 +40,6 @@ class ElectricCar {
   + charge(): void
 }
 
-interface Chargeable {
-  + charge() : void
-}
-
 Vehicle <|-- Car
 Car <|-- ElectricCar
 Chargeable <|.. ElectricCar
